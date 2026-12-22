@@ -1,17 +1,23 @@
-# todo_app
+# My Tasks — To-Do App (Flutter / Android)
 
-A new Flutter project.
+A clean, modern To-Do list app built with Flutter & Material 3.
 
-## Getting Started
+## Download APK
 
-This project is a starting point for a Flutter application.
+- **Direct Download:** [MyTasks-v1.0.0.apk](https://github.com/zax925499-cell/my-tasks-todo-app/raw/main/releases/MyTasks-v1.0.0.apk)
+- **File Size:** ~48 MB (Release APK, signed with Android debug key)
+- **SHA-256:** `7fa35351184cb49f432215bf30d5a71ee547af2bf894fc4868f979f396ed8ace`
 
-A few resources to get you started if this is your first Flutter project:
+> **Install Tip:** Download the `.apk` on your Android phone, tap it, and allow **Install unknown apps** if prompted.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Add & edit tasks with title and optional notes
+- Priority levels (**Low**, **Medium**, **High**) with color badges
+- Categories (**Personal**, **Work**, **Study**, **Shopping**, **Health**)
+- Due dates (*Today*, *Tomorrow*, or custom date picker) with overdue highlight
+- Filter tabs (**All**, **Active**, **Done**, **Priority**) + live search bar
+- Animated daily progress card
+- Swipe-to-delete with **Undo** + **Clear completed** option
+- Light & Dark mode toggle
+- Offline persistence via Android `SharedPreferences`
